@@ -32,7 +32,9 @@ flowchart LR
 | **80.28%** of revenue came from mixed-brand baskets, which were 57.0% of all baskets | [Retail Performance Analytics](https://github.com/siddharthaananthula/retail-performance-analytics) |
 | **78.28%** of transaction lines had no matching promotion record, so I rejected the observational design before estimating any uplift | [Promo Effectiveness](https://github.com/siddharthaananthula/promo-effectiveness) |
 | **9 of 10** out-of-scope and adversarial requests correctly escalated or refused by an MCP-connected agent | [Internal Help-Centre Agent](https://github.com/siddharthaananthula/internal-help-centre-agent) |
-| **69%** of populated Victorian SA2 areas had no mapped AFL community venue | [Grassroots Footy Map](https://github.com/siddharthaananthula/afl-accessibility-map) |
+| **372** exceptions raised by nine SQL rules across three source extracts, with every record and balance reconciled | [FATCA/CRS Data Checks](https://github.com/siddharthaananthula/fatca-crs-data-checks) |
+| **4** satisfaction drivers each explained 15% to 22% of R², and 3 customer segments held stable across reruns (ARI 0.89 to 1.00) | [Customer Driver Analysis](https://github.com/siddharthaananthula/customer-driver-analysis) |
+| **5.4x** claim-frequency spread between top and bottom deciles from a Poisson GLM on 678,013 motor policies (test Gini 0.287) | [Motor Pricing GLM](https://github.com/siddharthaananthula/motor-pricing-glm) |
 
 ### Tools
 
@@ -49,6 +51,8 @@ flowchart LR
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 ![GeoPandas](https://img.shields.io/badge/GeoPandas%20%C2%B7%20QGIS-139C5A?style=flat&logo=qgis&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ### Featured projects
@@ -57,7 +61,9 @@ flowchart LR
 |---|---|
 | [**Retail Performance Analytics**](https://github.com/siddharthaananthula/retail-performance-analytics) | 2.6M transaction lines through PostgreSQL and dbt (20 models, 73 tests, CI) into a seven-page Power BI report, with key figures checked against independent SQL. [Site](https://siddharthaananthula.github.io/retail-performance-analytics/) |
 | [**Promo Effectiveness**](https://github.com/siddharthaananthula/promo-effectiveness) | Tests whether campaign data can support an uplift estimate, finds it can't, and designs a randomised holdout sized with a power analysis instead |
+| [**FATCA/CRS Data Checks**](https://github.com/siddharthaananthula/fatca-crs-data-checks) | Python and DuckDB SQL pipeline with source-to-target mapping, nine validation rules, a 372-item exception register and an Excel workpaper, on synthetic data |
+| [**Customer Driver Analysis**](https://github.com/siddharthaananthula/customer-driver-analysis) | Weighted key driver analysis in R on a 2,831-respondent survey, an importance vs performance matrix and 3 stable customer segments |
+| [**Motor Pricing GLM**](https://github.com/siddharthaananthula/motor-pricing-glm) | Poisson and Gamma GLMs in R on 678,013 motor policies, an xgboost challenger, a double lift chart and a one-page pricing paper |
 | [**Internal Help-Centre Agent**](https://github.com/siddharthaananthula/internal-help-centre-agent) | OpenAI tool-calling agent with read-only MCP tools, a 30-question evaluation set, cost and latency logging, and a go-live agent card (prototype) |
 | [**300,000 Streets of Melbourne**](https://github.com/siddharthaananthula/300-000-School-Streets) | Team capstone with Regen Melbourne: school-street safety screen built from crash, OpenStreetMap, EPA and ABS data, with a Leaflet.js dashboard. [Dashboard](https://siddharthaananthula.github.io/300-000-School-Streets/) |
-| [**Grassroots Footy Map**](https://github.com/siddharthaananthula/afl-accessibility-map) | 252 AFL community venues mapped against ABS disadvantage data across Victoria. [Map](https://siddharthaananthula.github.io/afl-accessibility-map/) |
 | [**The Substitution Gap**](https://github.com/siddharthaananthula/substitution-gap) | Grocery substitution ranking based on shopper behaviour, with customer-level evaluation (in progress) |
