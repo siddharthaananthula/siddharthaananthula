@@ -9,7 +9,7 @@
 
 Data analyst and data scientist · Master of Data Science, RMIT University (2026).
 
-- 🟢 **Open to** data analyst, data scientist and AI engineering roles in Australia
+- 🟢 **Open to** data analyst, data engineering, data scientist and AI engineering roles in Australia, permanent or contract
 - 🔭 Building **[The Substitution Gap](https://github.com/siddharthaananthula/substitution-gap)** in public: ranking grocery substitutes by whether shoppers accept them, not by product similarity (in progress)
 - 💬 Ask me about **dbt testing, MCP agents and how to evaluate them, or why I chose not to publish an uplift number**
 - 📄 Published: *CAPTCHA Recognition Using DCNN*, IJSREM, 2023
@@ -29,8 +29,8 @@ flowchart LR
 
 | Finding | Project |
 |---|---|
-| **80.28%** of revenue came from mixed-brand baskets, which were 57.0% of all baskets | [Retail Performance Analytics](https://github.com/siddharthaananthula/retail-performance-analytics) |
-| **78.28%** of transaction lines had no matching promotion record, so I rejected the observational design before estimating any uplift | [Promo Effectiveness](https://github.com/siddharthaananthula/promo-effectiveness) |
+| **80.28%** of revenue was accounted for by mixed-brand baskets, which were 57.0% of all baskets | [Retail Performance Analytics](https://github.com/siddharthaananthula/retail-performance-analytics) |
+| **277** matched pairs balanced on 14 factors, but pre-campaign spending trends still differed (slope SMD −1.053), so I rejected the observational design before estimating any uplift | [Promo Effectiveness](https://github.com/siddharthaananthula/promo-effectiveness) |
 | **9 of 10** out-of-scope and adversarial requests correctly escalated or refused by an MCP-connected agent | [Internal Help-Centre Agent](https://github.com/siddharthaananthula/internal-help-centre-agent) |
 | **372** exceptions raised by nine SQL rules across three source extracts, with every record and balance reconciled | [FATCA/CRS Data Checks](https://github.com/siddharthaananthula/fatca-crs-data-checks) |
 | **4** satisfaction drivers each explained 15% to 22% of R², and 3 customer segments held stable across reruns (ARI 0.89 to 1.00) | [Customer Driver Analysis](https://github.com/siddharthaananthula/customer-driver-analysis) |
@@ -59,7 +59,7 @@ flowchart LR
 
 | Project | What it shows |
 |---|---|
-| [**Retail Performance Analytics**](https://github.com/siddharthaananthula/retail-performance-analytics) | 2.6M transaction lines through PostgreSQL and dbt (20 models, 73 tests, CI) into a seven-page Power BI report, with key figures checked against independent SQL. [Site](https://siddharthaananthula.github.io/retail-performance-analytics/) |
+| [**Retail Performance Analytics**](https://github.com/siddharthaananthula/retail-performance-analytics) | 2.6M transaction lines through PostgreSQL and dbt (20 models, 73 tests, CI) into a seven-page Power BI report, with key figures checked against independent SQL. Extended with a PostgreSQL-to-Databricks parallel run: 8 of 8 report figures and 29 of 29 checks matched. [Site](https://siddharthaananthula.github.io/retail-performance-analytics/) |
 | [**Promo Effectiveness**](https://github.com/siddharthaananthula/promo-effectiveness) | Tests whether campaign data can support an uplift estimate, finds it can't, and designs a randomised holdout sized with a power analysis instead |
 | [**FATCA/CRS Data Checks**](https://github.com/siddharthaananthula/fatca-crs-data-checks) | Python and DuckDB SQL pipeline with source-to-target mapping, nine validation rules, a 372-item exception register and an Excel workpaper, on synthetic data |
 | [**Customer Driver Analysis**](https://github.com/siddharthaananthula/customer-driver-analysis) | Weighted key driver analysis in R on a 2,831-respondent survey, an importance vs performance matrix and 3 stable customer segments |
